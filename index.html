@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+   <link rel="stylesheet" href="css/main.css">
+    <title>math</title>
+</head>
+<body>
+    <section id="sec-one" class=" mx-auto p-3">
+        <div class="my-container  ">
+         <div class="data" class="d-flex flex-column  ">
+          <div class=" w-75 text-one mx-auto  p-3">
+    <h1 class="text-center" id="one">Bookmarker</h1>
+    </div>
+     <div class=" text-tow mx-auto  p-2">
+    <h2 class="text-center" id="tow">
+
+      <i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i>
+</h2>
+
+      </div>
+          <div class="my-form-one w-100 p-2">
+             <label for="siteNameInput">
+              <i class="fa-solid fa-book-bookmark pe-2"></i>Name</label>
+            <input placeholder="bockmark Name" id="siteNameInput" type="text"  class="form-control w-100">
+
+             </div>
+
+          <div class="my-form-one w-100 p-2">
+         
+            <label for="siteUrlInput">
+              <i class="fa-solid fa-link pe-2"></i>urlInpt</label>
+            <input placeholder="Website Url" id="siteUrlInput"  type="text"  class="form-control w-100">
+
+            <button onclick="addSite()" class="btn btn-primary mt-3">Submit</button>
+
+           </div> 
+            </div>
+            </div>
+      <table class="table text-center mx-auto w-75">
+  <thead>
+    <th>ID</th>
+  <th>Website Name</th>
+  <th>visit</th>
+  <th>Delete</th>
+  </thead>
+  <tbody id="dataTable" >
+   </tbody>
+
+    
+</table>
+
+</div>
+</div>
+    </section>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       <script src="js/main.js"></script>  
+       <script src="js/all.min.js"></script>  
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

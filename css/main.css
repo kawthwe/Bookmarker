@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: #faecda;
+    font-family: "PT Sans Caption", sans-serif;
+}
+
+.my-container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+ 
+    height: 80vh;
+
+}
+.my-form{
+        width: 80%;
+        background-color: red;
+    }
+h1{
+   
+  font-family: "Pacifico", cursive;
+  font-weight: 800;
+  font-style: normal;
+  background-color: #f4a44f;
+
+
+}
+h1::before{
+    background-color: #f4a44f;
+   height: 2px;
+}
+h1::before{
+   content: ("=============");
+   height: 10px;
+}
+h1:hover{
+      background-color: #4f8ef4;
+   
+  height: 100%;
+}
+h2{
+    font-size: xx-large;
+color: #0b9678;  /* fallback for old browsers */
+color: -webkit-linear-gradient(to right, #6be585, #f5e0a9);  /* Chrome 10-25, Safari 5.1-6 */
+color: linear-gradient(to right, #6be585, #f5e0a9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+ 
